@@ -1,0 +1,151 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background: #111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background: #06b6d4;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background: #22d3ee;
+}
+
+/* Navbar Hover Effect */
+nav a{
+    transition: all 0.3s ease;
+}
+
+nav a:hover{
+    color: #22d3ee;
+}
+
+/* Project Cards */
+.project-card{
+    transition: all 0.3s ease;
+}
+
+.project-card:hover{
+    transform: translateY(-8px);
+}
+
+/* Certificate Cards */
+.certificate-card{
+    transition: all 0.3s ease;
+}
+
+.certificate-card:hover{
+    transform: scale(1.03);
+}
+
+/* Buttons */
+.btn-primary{
+    background: #06b6d4;
+    color: black;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary:hover{
+    background: #22d3ee;
+}
+
+.btn-outline{
+    border: 2px solid #06b6d4;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-outline:hover{
+    background: #06b6d4;
+    color: black;
+}
+
+/* Profile Image */
+.profile-img{
+    border-radius: 50%;
+    border: 4px solid #06b6d4;
+    transition: 0.4s;
+}
+
+.profile-img:hover{
+    transform: scale(1.05);
+}
+
+/* Contact Form */
+input,
+textarea{
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus{
+    border-color: #06b6d4 !important;
+    box-shadow: 0 0 10px rgba(6,182,212,0.4);
+}
+
+/* Section Animation */
+.fade-up{
+    animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer */
+footer{
+    border-top: 1px solid #1f2937;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    h1{
+        font-size: 2rem;
+    }
+
+    h2{
+        font-size: 1.8rem;
+    }
+
+    p{
+        font-size: 0.95rem;
+    }
+
+}

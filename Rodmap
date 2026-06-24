@@ -1,0 +1,18 @@
+portfolio/
+│
+├── index.html
+├── about.html
+├── projects.html
+├── skills.html
+├── certificates.html
+├── contact.html
+├── resume.pdf
+│
+├── css/
+│   └── style.css
+│
+├── images/
+│   └── profile.jpg
+│
+└── js/
+    └── script.js
